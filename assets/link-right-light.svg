@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="171" height="94" viewBox="629 286 171 94" role="img" aria-label="Night sky"><title>Night sky</title><style>
+.s{fill:#fff;animation:tw 2s ease-in-out infinite alternate}
+@keyframes tw{from{opacity:1}to{opacity:.1}}
+.w{opacity:var(--o);transform-box:fill-box;transform-origin:center;animation:wa 12s ease-out infinite}
+@keyframes wa{0%,5%,100%{opacity:var(--o);transform:none}1.5%{opacity:1;transform:scale(1.8)}}
+.h{transform-box:fill-box;transform-origin:center;animation:po .5s cubic-bezier(.2,1.5,.4,1) .3s backwards}
+@keyframes po{from{opacity:0;transform:scale(.3)}}
+.l{animation:sl .42s cubic-bezier(.7,0,.15,1) 0.95s backwards}
+@keyframes sl{from{transform:translateX(var(--x))}}
+.k,.o{opacity:0;transform-box:fill-box;animation:ko 1.4s linear}
+.k{transform-origin:50% 100%;animation-name:kk}
+@keyframes kk{0%,68%{opacity:1;transform:none;animation-timing-function:cubic-bezier(.6,0,.9,.5)}89%{opacity:1;transform:translateY(var(--y)) scaleY(.12)}89.1%,100%{opacity:0}}
+@keyframes ko{0%,89%{opacity:1}89.1%,100%{opacity:0}}
+.q{transform-box:fill-box;transform-origin:50% 0;animation:kq 1.4s cubic-bezier(.2,1.6,.4,1)}
+@keyframes kq{0%,84%{opacity:0;transform:scaleY(.55)}84.1%{opacity:1;transform:scaleY(.55)}100%{opacity:1;transform:none}}
+.y{animation:ty 0.05s step-end backwards}
+@keyframes ty{from{opacity:0}}
+.v{animation:sw .55s cubic-bezier(.4,0,.2,1) backwards}
+@keyframes sw{from{transform:translateX(-680px)}}
+.a{transform-box:fill-box;transform-origin:15% 90%;animation:la .9s cubic-bezier(.16,1,.3,1) 2.07s backwards,fl 5s ease-in-out 4s infinite}
+@keyframes la{from{opacity:0;transform:translate(-10px,-26px) rotate(-35deg)}}
+@keyframes fl{0%,24%,100%{transform:none}6%,18%{transform:rotate(-16deg)}12%{transform:rotate(6deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><clipPath id="k"><rect width="800" height="380" rx="14"/></clipPath><radialGradient id="n" cx=".5" cy="0" r=".8"><stop stop-color="#39424f"/><stop offset=".5" stop-color="#1a2029"/><stop offset="1" stop-color="#0d1117"/></radialGradient></defs><g clip-path="url(#k)"><rect width="800" height="380" fill="url(#n)"/><g class="w" style="--o:0.71;animation-delay:1.82s"><g class="s" style="animation-duration:1.22s;animation-delay:-2.38s"><circle cx="695.0" cy="364.8" r="1.11"/><circle cx="695.0" cy="364.8" r="3.1" fill="#fff" opacity=".14"/></g></g><g class="w" style="--o:0.75;animation-delay:1.80s"><g class="s" style="animation-duration:0.50s;animation-delay:-0.10s"><circle cx="755.1" cy="356.0" r="0.50"/></g></g><g class="w" style="--o:0.77;animation-delay:1.64s"><g class="s" style="animation-duration:0.57s;animation-delay:-0.18s"><circle cx="754.6" cy="321.9" r="1.00"/><circle cx="754.6" cy="321.9" r="2.8" fill="#fff" opacity=".14"/></g></g><g class="w" style="--o:0.73;animation-delay:1.54s"><g class="s" style="animation-duration:0.89s;animation-delay:-1.76s"><circle cx="699.1" cy="305.2" r="0.93"/></g></g><g class="w" style="--o:0.41;animation-delay:1.63s"><g class="s" style="animation-duration:0.89s;animation-delay:-1.55s"><circle cx="708.6" cy="324.4" r="0.64"/></g></g><g class="w" style="--o:0.48;animation-delay:1.51s"><g class="s" style="animation-duration:0.83s;animation-delay:-1.04s"><circle cx="710.8" cy="297.5" r="1.06"/><circle cx="710.8" cy="297.5" r="3.0" fill="#fff" opacity=".14"/></g></g><g class="w" style="--o:0.74;animation-delay:1.55s"><g class="s" style="animation-duration:0.52s;animation-delay:-0.54s"><circle cx="740.4" cy="303.3" r="1.21"/><circle cx="740.4" cy="303.3" r="3.4" fill="#fff" opacity=".14"/></g></g></g></svg>
